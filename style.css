@@ -1310,4 +1310,7 @@ button { font-family: inherit; cursor: pointer; }
   .stats { grid-template-columns: 1fr; }
   .dashboard { grid-template-columns: 1fr; }
   .transactions { grid-column: auto; }
+    .sidebar {
+display: none;
+}
 }
